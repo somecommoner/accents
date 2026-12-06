@@ -13,6 +13,7 @@ ns.Accent{
             ["you're"] = "ye're", ["you've"] = "ye've", ["you'll"] = "ye'll", ["you'd"] = "ye'd",
             ["my"] = "me", ["myself"] = "meself",
             ["yes"] = "aye", ["yeah"] = "aye", ["yep"] = "aye",
+            ["hey"] = "how're ye", ["hello"] = "well met", ["hi"] = "hail",
             ["no"] = "nae", ["not"] = "nae", ["nope"] = "nae",
             ["don't"] = "dinnae", ["doesn't"] = "disnae", ["didn't"] = "didnae",
             ["can't"] = "cannae", ["cannot"] = "cannae", ["couldn't"] = "couldnae",
@@ -30,6 +31,13 @@ ns.Accent{
         },
         phrases = {
             ["going to"] = "gonnae", ["want to"] = "wantae", ["got to"] = "gottae",
+            ["hey there"] = "how're ye", ["hello there"] = "well met", ["hi there"] = "hail",
+            ["you're welcome"] = "nae bother", ["your welcome"] = "nae bother",
+            ["no problem"] = "nae bother", ["no worries"] = "nae bother",
+            ["thanks a lot"] = "much obliged", ["thank you so much"] = "much obliged",
+            ["thanks so much"] = "much obliged", ["thank you very much"] = "much obliged",
+            ["thanks very much"] = "much obliged", ["thanks heaps"] = "much obliged",
+            ["of course"] = "o' course", ["excuse me"] = "'scuse me",
         },
     },
     heavy = {

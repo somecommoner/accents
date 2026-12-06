@@ -34,6 +34,8 @@ ns.TYPOS = {
     ["thnigs"] = "things", ["tihnk"] = "think", ["thikn"] = "think",
     ["agian"] = "again", ["aigan"] = "again", ["abotu"] = "about", ["baout"] = "about",
     ["yuo"] = "you", ["yoru"] = "your",
+    ["tnak"] = "thank", ["thnak"] = "thank", ["thakn"] = "thank", ["tahnk"] = "thank",
+    ["tnaks"] = "thanks", ["thnaks"] = "thanks", ["thakns"] = "thanks", ["tahnks"] = "thanks",
 
     -- common misspellings
     ["alot"] = "a lot", ["noone"] = "no one", ["eachother"] = "each other",

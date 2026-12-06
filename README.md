@@ -44,7 +44,7 @@ Every WoW Forever race has its own. Light is easy to read; Heavy changes more.
 | Accent | Light | Heavy adds |
 | --- | --- | --- |
 | Human | Plain Stormwind speech: modern slang smoothed out (gonna → going to, okay → very well, yeah → aye, guys → friends) | well met, farewell, perhaps, truly, ere |
-| Dwarf | ye, yer, aye, nae, dinnae, cannae, wee, auld, aboot, lad, lass, gonnae, mornin' | th', tae, wi', an', ken, guid, verra |
+| Dwarf | ye, yer, aye, well met (hello), hail (hi), how're ye (hey), nae bother (you're welcome, no worries), much obliged (thanks a lot), o' course, 'scuse me, nae, dinnae, cannae, wee, auld, aboot, lad, lass, gonnae, mornin' | th', tae, wi', an', ken, guid, verra |
 | Night Elf | No shortened words (I am, it is), Ishnu-alah (hello), Elune-adore (goodbye) | indeed, perhaps, swiftly, an age |
 | Gnome | indeed, marvellous, nifty, terribly | doohickey, conundrum, recalibrate |
 | Orc | Throm-Ka (hello), Lok'tar (goodbye) | drops "the", "a" and "an" |
