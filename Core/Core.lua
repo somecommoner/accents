@@ -69,6 +69,7 @@ end
 --   accent    "dwarf"   an accent key, or "none"
 --   strength  "light" or "heavy"
 --   onlyIC    true      only while TRP3 says In Character
+--   tidy      true      fix common typos in any chat, IC or OOC
 --   channels  { SAY = true, ... }   see ns.CHANNELS
 --   greeted   true      the first-login note was shown
 
@@ -105,6 +106,7 @@ function ns.DB()
     end
     if db.strength ~= "heavy" then db.strength = "light" end
     if db.onlyIC == nil then db.onlyIC = true end
+    if db.tidy == nil then db.tidy = true end
     if type(db.channels) ~= "table" then
         db.channels = Copy(DEFAULT_CHANNELS)
     end

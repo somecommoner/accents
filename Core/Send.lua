@@ -16,21 +16,29 @@ local CHANNEL_OF = {
     WHISPER = "WHISPER", BN_WHISPER = "WHISPER",
 }
 
-local function Mutate(text, context)
-    local channel = CHANNEL_OF[context and context.chatType or "SAY"]
-    if not channel or not ns.DB().channels[channel] then
-        return text
+-- Typo fixing (any chat, IC or OOC, while its switch is on), then the
+-- accent (only in the chat types picked, and only while IsActive).
+-- force skips the checks, for /accents test and the settings preview.
+function ns.Process(text, chatType, force)
+    local db = ns.DB()
+    local out = text
+    if db.tidy then
+        out = ns.Tidy(out)
     end
-    if not ns.IsActive() then
-        return text
-    end
-    local accent, strength = ns.Current()
-    local ok, out = pcall(ns.Translate, text, channel, accent, strength)
-    if ok and type(out) == "string" and out ~= "" then
-        -- chat lines can't be longer than 255 bytes
-        if #out > 255 then
-            return text
+    local channel = CHANNEL_OF[chatType or "SAY"]
+    if force or (channel and db.channels[channel] and ns.IsActive()) then
+        local accent, strength = ns.Current()
+        if accent then
+            out = ns.Translate(out, channel or "SAY", accent, strength)
         end
+    end
+    return out
+end
+
+local function Mutate(text, context)
+    local ok, out = pcall(ns.Process, text, context and context.chatType or "SAY")
+    -- chat lines can't be longer than 255 bytes
+    if ok and type(out) == "string" and out ~= "" and #out <= 255 then
         return out
     end
     return text
@@ -91,6 +99,7 @@ local HELP = {
     "/accents on or off - switch it for this character",
     "/accents <accent> - pick one: %s, none",
     "/accents light or heavy - how strong",
+    "/accents typos on or off - fix common typos (any chat, IC or OOC)",
     "/accents test <text> - show what <text> would turn into",
     "/accents status",
 }
@@ -125,13 +134,11 @@ SlashCmdList.ACCENTS = function(msg)
         if cmd == "none" then
             ns.Print("no accent.")
         end
+    elseif cmd == "typos" and (rest == "on" or rest == "off") then
+        db.tidy = rest == "on"
+        ns.Print("typo fixing " .. rest .. ".")
     elseif cmd == "test" then
-        local accent, strength = ns.Current()
-        if not accent then
-            ns.Print("no accent picked.")
-        else
-            ns.Print(ns.Translate(rest, "SAY", accent, strength))
-        end
+        ns.Print(ns.Process(rest, "SAY", true))
     elseif cmd == "status" then
         SayStatus(true)
     else

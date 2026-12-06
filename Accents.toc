@@ -12,12 +12,19 @@ Libs/LibChatFilter/LibChatFilter.lua
 Core/Core.lua
 Core/Translate.lua
 
-# One file per accent. Each registers itself with ns.Accent.
+# One file per accent (WoW Forever's eight races). Each registers itself with ns.Accent.
+Accents/Shared.lua
+Accents/Human.lua
 Accents/Dwarf.lua
-Accents/Troll.lua
+Accents/NightElf.lua
 Accents/Gnome.lua
 Accents/Orc.lua
+Accents/Undead.lua
 Accents/Tauren.lua
+Accents/Troll.lua
+
+# Common typos, fixed before any accent.
+Lists/Typos.lua
 
 Core/Send.lua
 Core/Options.lua

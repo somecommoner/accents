@@ -112,8 +112,12 @@ local function Build()
     noTRP3:SetPoint("LEFT", onlyIC, "RIGHT", 240, 0)
     refreshers[#refreshers + 1] = function() noTRP3:SetShown(not ns.HasTRP3()) end
 
+    local tidy = Check(panel, "Fix common typos (teh, dont, recieve) in any chat, IC or OOC",
+        function() return db().tidy end, function(v) db().tidy = v end)
+    tidy:SetPoint("TOPLEFT", onlyIC, "BOTTOMLEFT", 0, -2)
+
     local accentLabel = Text(panel, "GameFontNormal", "Accent")
-    accentLabel:SetPoint("TOPLEFT", onlyIC, "BOTTOMLEFT", 4, -16)
+    accentLabel:SetPoint("TOPLEFT", tidy, "BOTTOMLEFT", 4, -16)
     accentLabel:SetWidth(80)
     local accent = Picker(panel, 160, AccentOptions,
         function() return db().accent end, function(v) db().accent = v end)
@@ -151,20 +155,19 @@ local function Build()
         end
     end
 
-    local tryHead = Text(panel, "GameFontNormal", "Try it (nothing is sent)")
+    local tryHead = Text(panel, "GameFontNormal", "Try it (nothing is sent; shows the accent even when OOC)")
     tryHead:SetPoint("TOPLEFT", lastLeft, "BOTTOMLEFT", 4, -18)
     local input = CreateFrame("EditBox", nil, panel, "InputBoxTemplate")
     input:SetSize(460, 22)
     input:SetAutoFocus(false)
     input:SetPoint("TOPLEFT", tryHead, "BOTTOMLEFT", 6, -6)
-    input:SetText("Hello there, little friend. You don't know what you're doing, do you?")
+    input:SetText("Hello there, little friend. You dont know what you're doing, do you?")
     input:SetCursorPosition(0)
     local output = Text(panel, "GameFontHighlight")
     output:SetPoint("TOPLEFT", input, "BOTTOMLEFT", -6, -8)
     output:SetPoint("RIGHT", panel, "RIGHT", -16, 0)
     local function Preview()
-        local a, s = ns.Current()
-        output:SetText(a and ns.Translate(input:GetText(), "SAY", a, s) or "(no accent picked)")
+        output:SetText(ns.Process(input:GetText(), "SAY", true))
     end
     input:SetScript("OnTextChanged", Preview)
     input:SetScript("OnEscapePressed", input.ClearFocus)

@@ -122,8 +122,8 @@ local function NewWord(s, lower)
 end
 
 -- One stretch of speech (no placeholders' insides).
-local function Speech(text, s, store)
-    text = Protect(text, PROTECT_SPEECH, store)
+-- Changes the words of text with s (an accent strength, or the typo list).
+local function Words(text, s, store)
     text = text:gsub("\226\128\153", "'") -- ’ -> '
     for _, p in ipairs(CompiledPhrases(s)) do
         text = text:gsub(p.pattern, function(found)
@@ -166,6 +166,11 @@ local function Speech(text, s, store)
     return text
 end
 
+-- One stretch of speech, without its *emote* and <emote> parts.
+local function Speech(text, s, store)
+    return Words(Protect(text, PROTECT_SPEECH, store), s, store)
+end
+
 local function Quotes(text, s, store)
     text = text:gsub("\226\128\156(.-)\226\128\157", function(inside) -- “ ”
         return "\226\128\156" .. Speech(inside, s, store) .. "\226\128\157"
@@ -197,4 +202,30 @@ function ns.Translate(text, chatType, accent, strength)
         text = Speech(text, s, store)
     end
     return Restore(text, store)
+end
+
+-- Typos -------------------------------------------------------------------
+-- ns.Tidy(text) fixes common typos (Lists/Typos.lua) in the whole line,
+-- ((OOC)) and emotes included. Links, tokens, URLs, raid markers and
+-- abbreviations like i.e. are left alone.
+
+local PROTECT_TIDY = {
+    "|H.-|h.-|h", "|T.-|t", "|A.-|a", "|K.-|k", "|c%x%x%x%x%x%x%x%x", "|r", "|n",
+    "%%x.[fl]?",
+    "%a[%w+.-]*://%S+", "www%.%S+",
+    "{.-}",
+    "%f[%a]%a%.%a%.",        -- i.e., e.g.
+}
+
+local typos
+function ns.Tidy(text)
+    if type(text) ~= "string" or text == "" or not ns.TYPOS then
+        return text
+    end
+    if text:find("^%s*/") or text:find("^%s*||") then
+        return text
+    end
+    typos = typos or { words = ns.TYPOS, phrases = ns.TYPO_PHRASES or {}, rules = {}, ing = false }
+    local store = {}
+    return Restore(Words(Protect(text, PROTECT_TIDY, store), typos, store), store)
 end
