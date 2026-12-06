@@ -6,6 +6,7 @@ ns.Accent{
     title = "Worgen",
     races = { "Worgen" },
     light = {
+        ing = true,
         words = {
             ["hello"] = "good day", ["hi"] = "good day", ["bye"] = "good day", ["goodbye"] = "good day",
             ["yes"] = "indeed", ["yeah"] = "indeed", ["very"] = "rather",
@@ -22,6 +23,5 @@ ns.Accent{
             ["nothing"] = "nuffin'", ["something"] = "somefin'",
             ["isn't"] = "ain't", ["aren't"] = "ain't", ["my"] = "me",
         },
-        ing = true,
     },
 }

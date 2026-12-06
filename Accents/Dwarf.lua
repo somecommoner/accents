@@ -6,6 +6,7 @@ ns.Accent{
     title = "Dwarf",
     races = { "Dwarf", "DarkIronDwarf" },
     light = {
+        ing = true,
         words = {
             ["you"] = "ye", ["your"] = "yer", ["yours"] = "yers",
             ["yourself"] = "yerself", ["yourselves"] = "yerselves",
@@ -40,6 +41,5 @@ ns.Accent{
             ["never"] = "ne'er", ["over"] = "o'er", ["ever"] = "e'er", ["how"] = "hoo",
             ["head"] = "heid", ["dead"] = "deid", ["home"] = "hame", ["stone"] = "stane",
         },
-        ing = true,
     },
 }

@@ -6,6 +6,7 @@ ns.Accent{
     title = "Goblin",
     races = { "Goblin" },
     light = {
+        ing = true,
         words = {
             ["you"] = "ya", ["your"] = "yer", ["you're"] = "yer",
             ["friend"] = "pal", ["buddy"] = "pal", ["money"] = "moolah",
@@ -24,6 +25,5 @@ ns.Accent{
             ["the"] = "da", ["this"] = "dis", ["that"] = "dat", ["these"] = "dese", ["those"] = "dose",
             ["them"] = "dem", ["what"] = "wha'", ["hello"] = "hey", ["listen"] = "lissen",
         },
-        ing = true,
     },
 }

@@ -134,7 +134,15 @@ local function Speech(text, s, store)
     local capNext, dropped = false, false
     text = text:gsub("%a[%a']*", function(word)
         local core, tail = word:match("^(.-)('*)$")
-        local out = NewWord(s, core:lower())
+        local lower = core:lower()
+        local out = NewWord(s, lower)
+        -- something's -> somethin's, what's -> whit's (unless the word list has it)
+        if out == nil and lower:find("'s$") then
+            local base = NewWord(s, lower:sub(1, -3))
+            if base and base ~= "" then
+                out = base:gsub("'$", "") .. "'s" -- somethin' + 's -> somethin's
+            end
+        end
         if out == "" then
             -- a dropped word passes its capital letter on: "The axe" -> "Axe"
             capNext = capNext or core:find("^%u") ~= nil

@@ -6,6 +6,7 @@ ns.Accent{
     title = "Troll",
     races = { "Troll", "ZandalariTroll" },
     light = {
+        ing = true,
         words = {
             ["you"] = "ya", ["your"] = "ya", ["you're"] = "ya", ["yourself"] = "yaself",
             ["the"] = "da", ["this"] = "dis", ["that"] = "dat", ["these"] = "dese", ["those"] = "dose",
@@ -24,6 +25,5 @@ ns.Accent{
             ["through"] = "troo", ["thanks"] = "tanks", ["thank"] = "tank",
         },
         phrases = { ["going to"] = "gonna" },
-        ing = true,
     },
 }

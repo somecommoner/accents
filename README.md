@@ -36,14 +36,14 @@ When the game locks chat down (some instance combat), lines go out unchanged.
 
 | Accent | Starts on | Light | Heavy adds |
 | --- | --- | --- | --- |
-| Dwarf | Dwarf, Dark Iron | ye, yer, aye, nae, dinnae, cannae, wee, auld, aboot, lad, lass, gonnae | th', tae, wi', an', ken, guid, verra, mornin' |
-| Troll | Troll, Zandalari | ya, da, dis, dat, dem, wit, tink, mon | be (for is/are/am), mudda, bruddah, mornin' |
+| Dwarf | Dwarf, Dark Iron | ye, yer, aye, nae, dinnae, cannae, wee, auld, aboot, lad, lass, gonnae, mornin' | th', tae, wi', an', ken, guid, verra |
+| Troll | Troll, Zandalari | ya, da, dis, dat, dem, wit, tink, mon, mornin' | be (for is/are/am), mudda, bruddah |
 | Gnome | Gnome, Mechagnome | indeed, marvellous, nifty, terribly | doohickey, conundrum, recalibrate |
-| Goblin | Goblin | ya, yer, pal, moolah, ain't, 'cause, gonna, wanna | da, dis, dat, wha', mornin' |
+| Goblin | Goblin | ya, yer, pal, moolah, ain't, 'cause, gonna, wanna, mornin' | da, dis, dat, wha' |
 | Orc | Orc, Mag'har | Throm-Ka (hello), Lok'tar (goodbye) | drops "the", "a" and "an" |
 | Tauren | Tauren, Highmountain | no shortened words: do not, I am, it is | greetings, Earth Mother guide you |
 | Draenei | Draenei, Lightforged | no shortened words | th → z, w → v (ze, zis, vat, ve) |
-| Worgen | Worgen | good day, indeed, rather, splendid, cheers | drops the h ('ello, 'ave, 'im), nuffin' |
+| Worgen | Worgen | good day, indeed, rather, splendid, cheers, mornin' | drops the h ('ello, 'ave, 'im), nuffin' |
 
 Humans, night elves, blood elves, undead and others start on None; pick any accent for them.
 
