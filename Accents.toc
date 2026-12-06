@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: Accents
+## Notes: Gives your character's speech an accent for their race (dwarf, troll, goblin and more) while you're In Character in TRP3. /accents for settings.
+## Author: somecommoner
+## Version: 0.1.0
+## OptionalDeps: totalRP3
+## SavedVariablesPerCharacter: AccentsCharDB
+
+Libs/LibStub/LibStub.lua
+Libs/LibChatFilter/LibChatFilter.lua
+
+Core/Core.lua
+Core/Translate.lua
+
+# One file per accent. Each registers itself with ns.Accent.
+Accents/Dwarf.lua
+Accents/Troll.lua
+Accents/Gnome.lua
+Accents/Goblin.lua
+Accents/Orc.lua
+Accents/Tauren.lua
+Accents/Draenei.lua
+Accents/Worgen.lua
+
+Core/Send.lua
+Core/Options.lua
