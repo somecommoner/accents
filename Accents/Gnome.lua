@@ -4,7 +4,7 @@ local _, ns = ...
 ns.Accent{
     key = "gnome",
     title = "Gnome",
-    races = { "Gnome", "Mechagnome" },
+    races = { "Gnome" },
     light = {
         words = {
             ["yes"] = "indeed", ["yeah"] = "indeed",

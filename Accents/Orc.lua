@@ -4,7 +4,7 @@ local _, ns = ...
 ns.Accent{
     key = "orc",
     title = "Orc",
-    races = { "Orc", "MagharOrc" },
+    races = { "Orc" },
     light = {
         words = {
             ["hello"] = "Throm-Ka", ["hi"] = "Throm-Ka", ["greetings"] = "Throm-Ka",

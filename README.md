@@ -1,10 +1,10 @@
 # Accents
 
-Gives your character's speech an accent for their race while you roleplay. Type normally; what goes out is in your character's voice.
+Gives your character's speech an accent for their race while you roleplay, for WoW Forever's eight races. Type normally; what goes out is in your character's voice.
 
 > You don't know what you're doing, little friend.
 >
-> Ye dinnae know what ye're doing, wee friend. *(Dwarf)*
+> Ye dinnae know what ye're doin', wee friend. *(Dwarf)*
 
 For WoW Forever. Works with Total RP 3: by default the accent is only on while TRP3 says you're **In Character**, so it switches off when you go OOC and back on when you go IC. Without TRP3 it's simply on.
 
@@ -36,16 +36,13 @@ When the game locks chat down (some instance combat), lines go out unchanged.
 
 | Accent | Starts on | Light | Heavy adds |
 | --- | --- | --- | --- |
-| Dwarf | Dwarf, Dark Iron | ye, yer, aye, nae, dinnae, cannae, wee, auld, aboot, lad, lass, gonnae, mornin' | th', tae, wi', an', ken, guid, verra |
-| Troll | Troll, Zandalari | ya, da, dis, dat, dem, wit, tink, mon, mornin' | be (for is/are/am), mudda, bruddah |
-| Gnome | Gnome, Mechagnome | indeed, marvellous, nifty, terribly | doohickey, conundrum, recalibrate |
-| Goblin | Goblin | ya, yer, pal, moolah, ain't, 'cause, gonna, wanna, mornin' | da, dis, dat, wha' |
-| Orc | Orc, Mag'har | Throm-Ka (hello), Lok'tar (goodbye) | drops "the", "a" and "an" |
-| Tauren | Tauren, Highmountain | no shortened words: do not, I am, it is | greetings, Earth Mother guide you |
-| Draenei | Draenei, Lightforged | no shortened words | th → z, w → v (ze, zis, vat, ve) |
-| Worgen | Worgen | good day, indeed, rather, splendid, cheers, mornin' | drops the h ('ello, 'ave, 'im), nuffin' |
+| Dwarf | Dwarf | ye, yer, aye, nae, dinnae, cannae, wee, auld, aboot, lad, lass, gonnae, mornin' | th', tae, wi', an', ken, guid, verra |
+| Troll | Troll | ya, da, dis, dat, dem, wit, tink, mon, mornin' | be (for is/are/am), mudda, bruddah |
+| Gnome | Gnome | indeed, marvellous, nifty, terribly | doohickey, conundrum, recalibrate |
+| Orc | Orc | Throm-Ka (hello), Lok'tar (goodbye) | drops "the", "a" and "an" |
+| Tauren | Tauren | no shortened words: do not, I am, it is | greetings, Earth Mother guide you |
 
-Humans, night elves, blood elves, undead and others start on None; pick any accent for them.
+Humans, night elves and undead start on None; pick any accent for them.
 
 ## Adding or changing an accent
 

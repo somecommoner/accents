@@ -16,11 +16,8 @@ Core/Translate.lua
 Accents/Dwarf.lua
 Accents/Troll.lua
 Accents/Gnome.lua
-Accents/Goblin.lua
 Accents/Orc.lua
 Accents/Tauren.lua
-Accents/Draenei.lua
-Accents/Worgen.lua
 
 Core/Send.lua
 Core/Options.lua
